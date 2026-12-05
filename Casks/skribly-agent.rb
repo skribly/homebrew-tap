@@ -5,8 +5,7 @@ cask "skribly-agent" do
   sha256 arm:   "ab38c16217990752d6bc6f3b16bfc10fb121c4636df5e2d9119ffeb3d0115001",
          intel: "f11b1aa142b20a7992d2c9583559b08f6cd04063fdc9483f0168f30129b5818a"
 
-  url "https://github.com/skribly/agent/releases/download/v#{version}/Skribly-#{version}-#{arch}-mac.zip",
-      verified: "github.com/skribly/agent/"
+  url "https://github.com/skribly/agent/releases/download/v#{version}/Skribly-#{version}-#{arch}-mac.zip"
   name "Skribly Agent"
   desc "Desktop IDE built around AI coding agents"
   homepage "https://agent.skribly.pl/"
