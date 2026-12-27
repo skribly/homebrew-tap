@@ -1,9 +1,9 @@
 cask "skribly-agent" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.2.0"
-  sha256 arm:   "4ba84760abd392df9f5d58103b9ac006e3eb95c56d3c10770f7de401f0d9c0b5",
-         intel: "513b433b8ca87fc20363daad14840e1461a2948dd0e695f9ded5515eed6dccd7"
+  version "1.3.0"
+  sha256 arm:   "1cf42de610640c532e5bd8049564202774f089c21c73cd4e9c782987a9027834",
+         intel: "4ef023f964015955df34a52fce10a1813dd7a73206d7aff95f5016bd756f1458"
 
   url "https://github.com/skribly/agent/releases/download/v#{version}/Skribly-#{version}-#{arch}-mac.zip"
   name "Skribly Agent"
