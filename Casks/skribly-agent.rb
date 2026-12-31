@@ -27,6 +27,8 @@ cask "skribly-agent" do
   end
 
   zap trash: [
+    "~/.local/bin/skribly",
+    "~/.skribly/control.json",
     "~/Library/Application Support/Skribly Agent",
     "~/Library/Caches/pl.dawidolko.skribly.agent",
     "~/Library/HTTPStorages/pl.dawidolko.skribly.agent",
